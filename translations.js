@@ -15,9 +15,9 @@ const translations = {
   en: {
     doc_title: "Matheus Teixeira — Fullstack Developer",
     doc_description:
-      "Matheus Teixeira is a fullstack developer in Blumenau, Brazil, with over {years_experience} years in logistics and distribution systems built on .NET, Angular, Oracle, Kafka and Flutter.",
+      "Matheus Teixeira is a fullstack developer in Blumenau, Brazil, with over {years_experience} years in logistics, distribution and e-commerce integration systems built on .NET, Angular, Oracle, Kafka and Flutter.",
     og_description:
-      "Over {years_experience} years in logistics and distribution systems. .NET, Angular, Oracle, Kafka, Flutter.",
+      "Over {years_experience} years in logistics, distribution and e-commerce integration systems. .NET, Angular, Oracle, Kafka, Flutter.",
 
     nav_intro: "Intro",
     nav_background: "Background",
@@ -27,17 +27,26 @@ const translations = {
 
     hero_title: "Software developer. Product builder.",
     hero_text:
-      "Brazilian, with over {years_experience} years delivering scalable, high-performance solutions for logistics companies. I also build and run my own digital products, as a way to grow beyond code.",
+      "Brazilian, with over {years_experience} years delivering scalable, high-performance solutions for logistics and retail companies. I also build and run my own digital products, as a way to grow beyond code.",
 
     btn_email: "Send an email",
     btn_resume: "Download résumé",
     btn_github: "GitHub",
 
-    resume_file: "assets/Resume Matheus Teixeira.pdf",
+    resume_file: "assets/Resume Matheus Teixeira.pdf?v=40",
 
     /* ---------- Background ---------- */
     bg_label: "Background",
     now: "Now",
+
+    exp_role_0: "Senior Developer",
+    exp_desc_0:
+      "Backend systems and integrations connecting e-commerce, marketplaces, payment gateways and the group's ERP, so orders, inventory, products and payments flow end to end with full traceability.",
+    exp_desc_0_b1:
+      "Built the integration alerts center: the API, a real-time notification bell in Angular (SignalR) and a daily sweep job. Failures the e-commerce team can fix no longer turn into IT tickets; they surface as actionable alerts, deduplicated at the database level. Adopted by both the B2C and B2B integrations.",
+    exp_desc_0_b2:
+      "Bulk-load worker for a major retailer's daily stock-vs-sales report, with Dapper bulk writes into Oracle.",
+    exp_desc_0_b3: "DDD, CQRS/MediatR, automated and E2E tests.",
 
     exp_role_1: "Mid-level Developer",
     exp_desc_1: "Across the Product Platform, WMS and DRP teams.",
@@ -59,9 +68,9 @@ const translations = {
     see_more: "See more ↓",
     see_less: "See less ↑",
 
-    exp1_more_1_title: "ProductHub (current)",
+    exp1_more_1_title: "ProductHub",
     exp1_more_1_desc:
-      "The company's central product platform, replacing the legacy system as the source of truth for the catalog: any system or API that needs product context calls the hub. I work on the catalog migration and on continuous sync, with jobs that detect drift between both sides and publish the events to Kafka topics.",
+      "The company's central product platform, replacing the legacy system as the source of truth for the catalog: any system or API that needs product context calls the hub. I worked on the catalog migration and on continuous sync, with jobs that detect drift between both sides and publish the events to Kafka topics.",
     exp1_more_2_title: "Product development Kanban board",
     exp1_more_2_desc:
       "Designed and delivered the digital board that tracks 25,000+ SKUs, replacing a spreadsheet five people maintained by hand. The main table is updated by a .NET job (Quartz) that holds the business rules, and a materialized view built from it feeds the Tableau dashboards. I optimized the queries with CTEs. Updated daily, no manual data entry.",
@@ -133,9 +142,9 @@ const translations = {
   pt: {
     doc_title: "Matheus Teixeira — Desenvolvedor Fullstack",
     doc_description:
-      "Matheus Teixeira é desenvolvedor fullstack em Blumenau, com mais de {years_experience} anos em sistemas de logística e distribuição em .NET, Angular, Oracle, Kafka e Flutter.",
+      "Matheus Teixeira é desenvolvedor fullstack em Blumenau, com mais de {years_experience} anos em sistemas de logística, distribuição e integrações de e-commerce em .NET, Angular, Oracle, Kafka e Flutter.",
     og_description:
-      "Mais de {years_experience} anos em sistemas de logística e distribuição. .NET, Angular, Oracle, Kafka, Flutter.",
+      "Mais de {years_experience} anos em sistemas de logística, distribuição e integrações de e-commerce. .NET, Angular, Oracle, Kafka, Flutter.",
 
     nav_intro: "Início",
     nav_background: "Trajetória",
@@ -145,17 +154,26 @@ const translations = {
 
     hero_title: "Desenvolvedor de software. Construtor de produtos.",
     hero_text:
-      "Brasileiro, com mais de {years_experience} anos entregando soluções escaláveis e performáticas para empresas do setor logístico. Também construo e opero meus próprios produtos digitais, como forma de crescer além do código.",
+      "Brasileiro, com mais de {years_experience} anos entregando soluções escaláveis e performáticas para empresas dos setores de logística e varejo. Também construo e opero meus próprios produtos digitais, como forma de crescer além do código.",
 
     btn_email: "Enviar e-mail",
     btn_resume: "Baixar currículo",
     btn_github: "GitHub",
 
-    resume_file: "assets/Currículo Matheus Teixeira.pdf",
+    resume_file: "assets/Currículo Matheus Teixeira.pdf?v=40",
 
     /* ---------- Trajetória ---------- */
     bg_label: "Trajetória",
     now: "Hoje",
+
+    exp_role_0: "Desenvolvedor Sênior",
+    exp_desc_0:
+      "Sistemas backend e integrações que conectam e-commerce, marketplaces, gateways de pagamento e o ERP do grupo, para que pedidos, estoque, produtos e pagamentos fluam de ponta a ponta com rastreabilidade.",
+    exp_desc_0_b1:
+      "Construí a central de alertas de integração: a API, o sino de notificações em Angular com aviso em tempo real (SignalR) e um job diário de varredura. Falhas que o time de e-commerce consegue corrigir deixaram de virar chamado de TI e passaram a ser alertas acionáveis, sem duplicidade (garantida no banco). Adotado pelas integrações B2C e B2B.",
+    exp_desc_0_b2:
+      "Worker de carga diária do relatório de estoque x vendas de um grande varejista, com gravação em lote via Dapper e Oracle.",
+    exp_desc_0_b3: "DDD, CQRS/MediatR, testes automatizados e E2E.",
 
     exp_role_1: "Desenvolvedor Pleno",
     exp_desc_1: "Passagem pelos times de Plataforma de Produtos, WMS e DRP.",
@@ -177,9 +195,9 @@ const translations = {
     see_more: "Ver detalhes ↓",
     see_less: "Ver menos ↑",
 
-    exp1_more_1_title: "ProductHub (atual)",
+    exp1_more_1_title: "ProductHub",
     exp1_more_1_desc:
-      "Plataforma central de produtos da empresa, que substitui o legado como fonte de verdade do catálogo: qualquer sistema ou API que precise de contexto de produto consulta o hub. Atuo na migração do catálogo e na sincronização contínua, com jobs que identificam divergências e publicam os eventos em filas Kafka.",
+      "Plataforma central de produtos da empresa, que substitui o legado como fonte de verdade do catálogo: qualquer sistema ou API que precise de contexto de produto consulta o hub. Atuei na migração do catálogo e na sincronização contínua, com jobs que identificam divergências e publicam os eventos em filas Kafka.",
     exp1_more_2_title: "Kanban de desenvolvimento de produtos",
     exp1_more_2_desc:
       "Projetei e entreguei o quadro digital que acompanha mais de 25 mil SKUs, substituindo uma planilha mantida à mão por um time de 5 pessoas. A tabela principal é atualizada por job em .NET (Quartz) com as regras de negócio, e uma view materializada alimentada a partir dela serve os dashboards em Tableau. Otimizei as consultas com CTEs. Atualização diária, sem entrada manual.",

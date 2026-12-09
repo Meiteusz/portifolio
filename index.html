@@ -8,19 +8,19 @@
   <!-- The year counts below are a no-JS fallback; main.js recomputes
        them from CAREER_START on load, in the visitor's language. -->
   <meta id="meta-description" name="description"
-    content="Matheus Teixeira is a fullstack developer in Blumenau, Brazil, with over 5 years in logistics and distribution systems built on .NET, Angular, Oracle, Kafka and Flutter.">
+    content="Matheus Teixeira is a fullstack developer in Blumenau, Brazil, with over 5 years in logistics, distribution and e-commerce integration systems built on .NET, Angular, Oracle, Kafka and Flutter.">
   <meta name="theme-color" content="#0A0B0D">
 
   <!-- Chalk M on the site's own ground. The .ico carries 16/32/48 for
        browsers and crawlers that ignore the SVG; iOS uses the PNG. -->
-  <link rel="icon" href="favicon.ico?v=39" sizes="32x32">
-  <link rel="icon" href="assets/favicon.svg?v=39" type="image/svg+xml">
-  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png?v=39">
+  <link rel="icon" href="favicon.ico?v=40" sizes="32x32">
+  <link rel="icon" href="assets/favicon.svg?v=40" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png?v=40">
 
   <meta property="og:type" content="website">
   <meta id="meta-og-title" property="og:title" content="Matheus Teixeira — Fullstack Developer">
   <meta id="meta-og-description" property="og:description"
-    content="Over 5 years in logistics and distribution systems. .NET, Angular, Oracle, Kafka, Flutter.">
+    content="Over 5 years in logistics, distribution and e-commerce integration systems. .NET, Angular, Oracle, Kafka, Flutter.">
   <meta name="twitter:card" content="summary_large_image">
 
   <script>document.documentElement.classList.add('js');</script>
@@ -31,7 +31,7 @@
     href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500&display=swap"
     rel="stylesheet">
 
-  <link rel="stylesheet" href="style.css?v=39">
+  <link rel="stylesheet" href="style.css?v=40">
 </head>
 
 <body>
@@ -71,10 +71,10 @@
       </p>
 
       <p class="bio" id="bioText">Brazilian, with over 5 years delivering scalable, high-performance solutions for
-        logistics companies. I also build and run my own digital products, as a way to grow beyond code.</p>
+        logistics and retail companies. I also build and run my own digital products, as a way to grow beyond code.</p>
 
       <div class="actions">
-        <a class="action action-primary" id="resumeLink" href="assets/Resume%20Matheus%20Teixeira.pdf"
+        <a class="action action-primary" id="resumeLink" href="assets/Resume%20Matheus%20Teixeira.pdf?v=40"
           target="_blank" rel="noopener">
           <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
             <path fill="currentColor"
@@ -108,8 +108,32 @@
       <ol class="ledger">
         <li class="entry">
           <div class="entry-key">
-            <span class="label">2024.05 —</span>
+            <span class="label">2026.11 —</span>
             <span class="label now" data-i18n="now">Now</span>
+          </div>
+          <div class="entry-body">
+            <h3 class="entry-title">Rovitex</h3>
+            <p class="entry-role" data-i18n="exp_role_0">Senior Developer</p>
+            <p class="entry-desc" data-i18n="exp_desc_0">Backend systems and integrations connecting e-commerce,
+              marketplaces, payment gateways and the group's ERP, so orders, inventory, products and payments flow end
+              to end with full traceability.</p>
+            <ul class="entry-bullets">
+              <li data-i18n="exp_desc_0_b1">Built the integration alerts center: the API, a real-time notification
+                bell in Angular (SignalR) and a daily sweep job. Failures the e-commerce team can fix no longer turn
+                into IT tickets; they surface as actionable alerts, deduplicated at the database level. Adopted by both
+                the B2C and B2B integrations.</li>
+              <li data-i18n="exp_desc_0_b2">Bulk-load worker for a major retailer's daily stock-vs-sales report, with
+                Dapper bulk writes into Oracle.</li>
+              <li data-i18n="exp_desc_0_b3">DDD, CQRS/MediatR, automated and E2E tests.</li>
+            </ul>
+            <p class="stack">C# · .NET · Angular · Oracle · RabbitMQ · Hangfire · SignalR · Refit · xUnit</p>
+          </div>
+        </li>
+
+        <li class="entry">
+          <div class="entry-key">
+            <span class="label">2024.05 —</span>
+            <span class="label">2026.11</span>
           </div>
           <div class="entry-body">
             <h3 class="entry-title">
@@ -130,10 +154,10 @@
             <div class="entry-more-wrap">
               <div class="entry-more" id="entry-more-1" inert>
                 <div class="more-item">
-                  <p class="more-item-title" data-i18n="exp1_more_1_title">ProductHub (current)</p>
+                  <p class="more-item-title" data-i18n="exp1_more_1_title">ProductHub</p>
                   <p class="more-item-desc" data-i18n="exp1_more_1_desc">The company's central product platform,
                     replacing the legacy system as the source of truth for the catalog: any system or API that needs
-                    product context calls the hub. I work on the catalog migration and on continuous sync, with jobs
+                    product context calls the hub. I worked on the catalog migration and on continuous sync, with jobs
                     that detect drift between both sides and publish the events to Kafka topics.</p>
                 </div>
                 <div class="more-item">
@@ -395,8 +419,8 @@
 
   </main>
 
-  <script src="translations.js?v=39"></script>
-  <script src="main.js?v=39"></script>
+  <script src="translations.js?v=40"></script>
+  <script src="main.js?v=40"></script>
 </body>
 
 </html>
